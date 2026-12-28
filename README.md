@@ -1,7 +1,8 @@
 # Laboration 2.2 REST-API 
 Ett REST-API byggt med Fastify och Mongo DB för att lagra spel. Genom CRUD (Create, Read, Update, Delete) kan spel hämtas, läggas till, uppdateras och raderas via API:et. Laborationen är en del av kursen DT193G Fullstacksutveckling med ramverk.
 
-## URL till REST-API 
+## URL till REST-API
+https://dt193-lab2-gamelog.onrender.com/games
 
 ## Teknik
 * Databas: Mongo DB
