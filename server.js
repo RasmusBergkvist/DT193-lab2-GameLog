@@ -21,11 +21,14 @@ fastify.get('/', async (request, reply) => {
 fastify.register(require("./routes/game.route"), { prefix: "/games" });
 
 
+//Port
+const port = process.env.PORT || 5000;
 
 //Startar applikationen
 const start = async () => {
   try {
-    await fastify.listen({ port: 5000 })
+    //Lyssnar på vilken port som servern startar på, host: "0.0.0.0." krävs av render. 
+    await fastify.listen({ port: port, host: "0.0.0.0"})
   } catch (err) {
     fastify.log.error(err)
     process.exit(1)
