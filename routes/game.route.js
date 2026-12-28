@@ -14,7 +14,7 @@ const validationSchema = {
             properties: {
                 title: { type: "string", minLength: 1 },
                 platform: { type: "string", minLength: 2 },
-                releaseYear: { type: "number", minimum: 1970, maximum: currentYear },
+                releaseYear: { type: "integer", minimum: 1970, maximum: currentYear },
                 hasPlayed: { type: "boolean" }
             }
         }

@@ -75,7 +75,7 @@ exports.updateGame = async (request, reply) => {
             return reply.code(404).send({ message: "Could not find game to update" })
         }
 
-        return reply.code(200).send({ message: "Game update!", game: editGame });
+        return reply.code(200).send({ message: "Game updated!", game: editGame });
 
     } catch (error) {
         //Om speltitel redan finns sparat till en annat spel.
@@ -104,7 +104,7 @@ exports.deleteGame = async (request, reply) => {
 
         //Om id inte hittas. 
         if (!removeGame) {
-            return reply.code(404).send({ message: "Cound not find game to delete" })
+            return reply.code(404).send({ message: "Could not find game to delete" })
         }
 
         return reply.code(200).send({ message: "Game deleted!" });
