@@ -4,6 +4,7 @@ const mongoose = require("mongoose");
 const gameSchema = new mongoose.Schema({
     title: {
         type: String,
+        unique: true,
         required: true,
         trim: true
     },
