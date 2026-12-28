@@ -75,7 +75,7 @@ exports.updateGame = async (request, reply) => {
             return reply.code(404).send({ message: "Could not find game to update" })
         }
 
-        return editGame;
+        return reply.code(200).send({ message: "Game update!", game: editGame });
 
     } catch (error) {
         //Om speltitel redan finns sparat till en annat spel.
